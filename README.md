@@ -22,10 +22,10 @@ Built to test autonomous agent supervision, empirical risk containment, and quan
 
 | Metric | Result | Metric | Result |
 | :--- | :--- | :--- | :--- |
-| **Cumulative Return** | **+5.38R** | **Max Drawdown** | **-1.11R** |
-| **Expectancy** | **+1.35R / trade** | **Profit Factor** | **5.85** |
-| **Win Rate** | **75.0%** (3W / 1L) | **Recovery Factor** | **4.85** |
-| **Cost Drag** | **12.2% of gross** | **Payoff Ratio** | **1.95x** |
+| **Cumulative Return** | **+4.02R** | **Max Drawdown** | **-1.36R** |
+| **Expectancy** | **+0.80R / trade** | **Profit Factor** | **2.63** |
+| **Win Rate** | **60.0%** (3W / 2L) | **Recovery Factor** | **2.96** |
+| **Cost Drag** | **21.7% of gross** | **Payoff Ratio** | **1.75x** |
 
 👉 **[View Full Verified Trade Ledger & Setup Attribution (TRADES.md)](TRADES.md)** · **[Live Desk Dashboard (wilsco.au/trade)](https://wilsco.au/trade)**
 <!-- SCOREBOARD_END -->
