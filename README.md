@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/tests-34%20passed-059669?style=flat-square" alt="Tests 34 Passed"/>
   <img src="https://img.shields.io/badge/venue-Hyperliquid%20L2-6366f1?style=flat-square" alt="Hyperliquid L2"/>
   <img src="https://img.shields.io/badge/risk%20unit-1R%20%3D%20%2450-b45309?style=flat-square" alt="1R = $50"/>
-  <img src="https://img.shields.io/badge/performance-%2B5.38R%20%C2%B7%20PF%205.85-0284c7?style=flat-square" alt="Performance"/>
+  <img src="https://img.shields.io/badge/performance-%2B4.02R%20%C2%B7%20PF%202.63-0284c7?style=flat-square" alt="Performance"/>
   <a href="https://wilsco.au/trade"><img src="https://img.shields.io/badge/live%20desk-wilsco.au%2Ftrade-b45309?style=flat-square" alt="Live Desk"/></a>
 </p>
 
@@ -76,8 +76,8 @@ Local Private SSOT (Studio M3 Ultra)           Public Verification (GitHub & Web
                            │
                            ▼
                   [journal/harness.db]
-                  • Real Cash ($768.94)
-                  • $3,835 Notional Size
+                  • Account Balance
+                  • Notional Position Size
                   • Exact Margin & Fees
                   [STRICTLY GITIGNORED]
                            │
