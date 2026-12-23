@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/python-3.11-0284c7?style=flat-square&logo=python&logoColor=white" alt="Python 3.11"/>
   <img src="https://img.shields.io/badge/tests-34%20passed-059669?style=flat-square" alt="Tests 34 Passed"/>
   <img src="https://img.shields.io/badge/venue-Hyperliquid%20L2-6366f1?style=flat-square" alt="Hyperliquid L2"/>
-  <img src="https://img.shields.io/badge/risk%20unit-1R%20%3D%20%2450-b45309?style=flat-square" alt="1R = $50"/>
+  <img src="https://img.shields.io/badge/risk%20unit-1R-b45309?style=flat-square" alt="Risk unit: 1R"/>
   <img src="https://img.shields.io/badge/performance-%2B4.02R%20%C2%B7%20PF%202.63-0284c7?style=flat-square" alt="Performance"/>
   <a href="https://wilsco.au/trade"><img src="https://img.shields.io/badge/live%20desk-wilsco.au%2Ftrade-b45309?style=flat-square" alt="Live Desk"/></a>
 </p>
@@ -44,7 +44,7 @@ The harness is engineered around four strict institutional rules:
 │    veto power over position sizing, leverage caps, and daily loss caps.│
 ├────────────────────────────────────────────────────────────────────────┤
 │ 2. DOLLAR AMOUNT ALWAYS MEANS RISK                                     │
-│    A prompt like "short eth $50" strictly means $50.00 at risk (1R),   │
+│    A prompt like "short eth $X" strictly means $X at risk (1R),        │
 │    never 1x spot size. Leverage and notional sizing are mathematically │
 │    derived from stop distance so max loss is fixed at exactly 1R.      │
 ├────────────────────────────────────────────────────────────────────────┤
@@ -96,15 +96,15 @@ Local Private SSOT (Studio M3 Ultra)           Public Verification (GitHub & Web
 Positions are monitored every 15 seconds against price boundaries:
 
 ```text
-ENTRY (e.g. Short ETH @ 2,684.50 · Risk $50 · 18x Isolated)
+ENTRY (e.g. Short ETH @ 2,684.50 · Risk 1R · 18x Isolated)
   │
   ├──► TP1 Hit (+2.55% · 2,616.00):
-  │       ├─ Bank 80% of position size (+$78.29 locked)
+  │       ├─ Bank 80% of position size (+1.57R locked)
   │       ├─ Auto-trail stop on remaining 20% runner to Breakeven (2,684.50)
   │       └─ Position becomes a risk-free free-roll
   │
   ├──► Outcome A: TP2 Runner Hit (+4.53% · 2,563.00) ──► Realize full R:R 2.26+
-  └──► Outcome B: Runner Stopped at Breakeven ──────────► Scratched at $0 loss
+  └──► Outcome B: Runner Stopped at Breakeven ──────────► Runner scratched at 0R
 ```
 
 ---
